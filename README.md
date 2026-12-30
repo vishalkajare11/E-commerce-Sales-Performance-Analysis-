@@ -1,4 +1,4 @@
-# E-commerce Sales Analysis
+# E-commerce Sales Performance Analysis
 
 An end-to-end e-commerce analysis project using **Excel, SQL, Python, and Power BI** to explore sales performance, customer behaviour, product/category performance, and order losses in a practice dataset.
 
@@ -231,4 +231,6 @@ Ecommerce-Sales-Analysis/
 
 **Vishal Kajare**
 
-E-commerce Sales Analysis | Excel • SQL • Python • Power BI
+[Email: vishalkajare02@gmail.com]
+
+[LinkedIn: https://www.linkedin.com/in/vishal-kajare-30558141b]
