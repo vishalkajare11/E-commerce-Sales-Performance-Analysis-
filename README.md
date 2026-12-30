@@ -143,39 +143,6 @@ The customer master and order data do not currently reconcile:
 
 - Orders table: **39,848** unique customer IDs.
 
-## Repository Structure
-
-The following is a suggested structure for publishing the project.
-
-```text
-Ecommerce-Sales-Analysis/
-│
-├── data/
-│   ├── orders.csv
-│   ├── customers.csv
-│   └── product.csv
-│
-├── excel/
-│   └── Ecommerce_Excel_Analysis.xlsx
-│
-├── sql/
-│   └── sql_code.sql
-│
-├── python/
-│   ├── python_work.py
-│   └── python_results/
-│       ├── Ecommerce_Python_Analysis.xlsx
-│       └── charts/
-│
-├── dashboard/
-│   ├── Ecommerce_Sales_Analysis.pbix
-│   └── screenshots/
-│       ├── sales-performance-overview.png
-│       ├── order-loss-operational-analysis.png
-│       └── customer-product-analysis.png
-│
-└── README.md
-```
 
 ## How to Run
 
